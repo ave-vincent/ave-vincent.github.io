@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{t as a}from"./DYU4P1I9.js";import{B as s,E as t,P as m,tt as o}from"./C8gzw2uc.js";import{t as r}from"./CsDTppoz.js";s();var e=m({name:"pump",__name:"index",setup:s=>(a("home"),(a,s)=>(o(),t(r,{variant:"page"})))});export{e as default};

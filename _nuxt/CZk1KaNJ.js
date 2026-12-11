@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{l as n}from"./BIuZiakO.js";import{t as o}from"./Cu3Drr2L.js";function t(){const t=n(),{connectAndLogin:r}=o();return{requireHlLogin:function(){return!!t.isConnectLogin||(r(),!1)}}}export{t};
